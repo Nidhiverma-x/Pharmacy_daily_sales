@@ -5,6 +5,13 @@ data:
   later_path: data/raw/later.csv
   holdout_path: data/raw/holdout_features.csv
 
+cleaning:
+  sentinel_column: discount_pct
+  sentinel_value: 9999
+  stuck_column: flu_cases_reported
+  stuck_start_date: "2026-03-04"
+  stuck_end_date: "2026-03-17"
+
 model:
   name: RandomForestRegressor
   n_estimators: 100
