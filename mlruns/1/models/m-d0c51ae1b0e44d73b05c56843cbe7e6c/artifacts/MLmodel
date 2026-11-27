@@ -1,0 +1,25 @@
+artifact_path: /Users/nidhiverma/Desktop/Pharmacy_daily_sales/mlruns/1/models/m-d0c51ae1b0e44d73b05c56843cbe7e6c/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.5
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.0
+    skops_trusted_types:
+    - numpy.dtype
+    - sklearn.tree._tree.Tree
+mlflow_version: 3.16.1
+model_id: m-d0c51ae1b0e44d73b05c56843cbe7e6c
+model_size_bytes: 22189783
+model_uuid: m-d0c51ae1b0e44d73b05c56843cbe7e6c
+prompts: null
+run_id: 3a7781e09cae4f318be7b074de923924
+utc_time_created: '2026-11-27 11:09:44.946322'

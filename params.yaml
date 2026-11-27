@@ -1,0 +1,14 @@
+data:
+  train_path: data/cleaned/train.csv
+  later_path: data/cleaned/later.csv
+  holdout_path: data/cleaned/holdout_features.csv
+
+model:
+  type: RandomForestRegressor
+  n_estimators: 200
+  max_depth: 12
+  random_state: 42
+
+training:
+  test_size: 0.2
+  random_state: 42
