@@ -1,0 +1,251 @@
+record_id,date,flu_cases_reported,temp_c,nearby_clinics,discount_pct,stock_lines,distance_to_hospital_km,shop_type,locality
+R50001,2026-09-01,173,33.3,6,1.4,2387,3.57,independent,Cantonment
+R50002,2026-09-01,101,35.0,1,9.9,3616,9.28,independent,Old Town
+R50003,2026-09-01,160,31.3,3,0.9,3251,7.08,chain,Old Town
+R50004,2026-09-01,74,42.2,3,2.4,3074,8.75,independent,Cantonment
+R50005,2026-09-01,167,11.6,11,23.2,3113,7.82,independent,Old Town
+R50006,2026-09-01,99,20.0,9,0.1,2780,4.05,hospital_store,Old Town
+R50007,2026-09-01,43,40.9,4,20.4,3287,3.32,chain,Cantonment
+R50008,2026-09-01,173,18.4,1,6.6,2809,6.66,independent,Old Town
+R50009,2026-09-01,16,33.8,2,11.0,2637,8.04,hospital_store,Old Town
+R50010,2026-09-01,40,33.4,5,1.0,2046,4.29,hospital_store,Old Town
+R50011,2026-09-01,12,31.6,3,0.1,3615,6.47,hospital_store,Old Town
+R50012,2026-09-02,44,17.2,8,13.4,3185,3.87,hospital_store,Cantonment
+R50013,2026-09-02,129,23.3,6,8.6,2297,3.64,hospital_store,Old Town
+R50014,2026-09-02,111,32.6,6,8.2,1648,5.11,hospital_store,New Town
+R50015,2026-09-02,188,21.8,2,16.0,4193,2.08,independent,New Town
+R50016,2026-09-02,103,39.0,0,3.9,1699,5.41,independent,Old Town
+R50017,2026-09-02,182,16.1,7,11.8,1571,9.68,independent,New Town
+R50018,2026-09-02,160,44.8,7,16.7,3460,8.72,independent,Cantonment
+R50019,2026-09-03,106,16.7,10,17.0,4130,7.96,hospital_store,Old Town
+R50020,2026-09-03,89,40.4,9,10.0,2430,2.37,hospital_store,Old Town
+R50021,2026-09-03,169,8.6,8,3.5,2718,4.72,independent,New Town
+R50022,2026-09-03,25,25.6,7,8.7,4026,6.82,independent,New Town
+R50023,2026-09-04,67,9.2,1,9.9,2053,3.42,hospital_store,Old Town
+R50024,2026-09-04,141,5.5,10,10.6,1940,2.04,chain,New Town
+R50025,2026-09-04,11,34.3,5,16.4,1674,1.75,hospital_store,Cantonment
+R50026,2026-09-04,145,12.3,2,17.6,1954,3.57,independent,New Town
+R50027,2026-09-04,47,6.5,10,20.5,2266,7.14,chain,New Town
+R50028,2026-09-04,38,33.2,2,11.6,3938,1.34,independent,Old Town
+R50029,2026-09-04,55,23.5,10,17.6,2767,4.66,hospital_store,Old Town
+R50030,2026-09-04,67,12.8,3,14.3,4006,9.14,independent,New Town
+R50031,2026-09-04,116,36.1,3,6.4,1497,5.24,hospital_store,New Town
+R50032,2026-09-04,3,29.2,2,7.0,4087,7.67,independent,Old Town
+R50033,2026-09-05,103,16.6,1,0.8,1759,1.8,chain,Old Town
+R50034,2026-09-05,199,10.9,2,21.7,1820,8.68,independent,Cantonment
+R50035,2026-09-05,180,17.9,5,8.5,3769,3.33,chain,Cantonment
+R50036,2026-09-05,7,17.4,12,18.1,4186,4.23,independent,Old Town
+R50037,2026-09-05,178,37.0,0,12.6,2443,3.01,hospital_store,Cantonment
+R50038,2026-09-05,92,30.8,2,2.2,3540,1.12,independent,New Town
+R50039,2026-09-05,80,35.0,4,3.1,2264,3.06,hospital_store,Old Town
+R50040,2026-09-05,127,8.7,3,14.3,4207,3.62,hospital_store,Old Town
+R50041,2026-09-05,53,16.8,2,17.6,2462,0.34,independent,Cantonment
+R50042,2026-09-06,104,18.7,12,8.6,2916,8.46,independent,Cantonment
+R50043,2026-09-06,22,36.0,11,24.0,2000,4.01,chain,Cantonment
+R50044,2026-09-06,141,28.0,5,22.8,2110,4.62,chain,New Town
+R50045,2026-09-06,51,6.2,6,3.0,3136,7.8,hospital_store,Old Town
+R50046,2026-09-06,126,22.6,5,2.0,2236,1.33,independent,Cantonment
+R50047,2026-09-06,84,34.7,3,18.5,1872,3.86,chain,Old Town
+R50048,2026-09-06,97,33.2,9,0.7,4257,5.8,independent,Old Town
+R50049,2026-09-06,168,15.9,10,7.2,1957,8.23,hospital_store,Old Town
+R50050,2026-09-06,72,26.9,2,5.1,3588,6.58,independent,Old Town
+R50051,2026-09-07,26,43.1,5,1.4,3469,5.86,hospital_store,Old Town
+R50052,2026-09-07,187,17.2,8,14.7,3166,0.2,chain,Cantonment
+R50053,2026-09-07,109,9.3,11,7.8,2152,1.06,independent,Old Town
+R50054,2026-09-07,49,34.2,2,23.9,4183,3.11,hospital_store,New Town
+R50055,2026-09-07,174,34.3,5,1.4,2888,4.74,hospital_store,Cantonment
+R50056,2026-09-07,49,5.8,12,0.2,2169,6.56,hospital_store,Old Town
+R50057,2026-09-08,4,6.0,4,15.7,1875,1.01,independent,Old Town
+R50058,2026-09-08,189,8.2,6,12.1,2356,2.36,hospital_store,New Town
+R50059,2026-09-08,67,25.3,9,9.8,1826,3.73,hospital_store,Cantonment
+R50060,2026-09-08,150,32.0,11,10.4,3098,2.45,chain,New Town
+R50061,2026-09-08,163,11.0,2,18.5,3195,4.41,hospital_store,Old Town
+R50062,2026-09-08,17,35.8,2,3.2,2786,8.21,independent,New Town
+R50063,2026-09-08,73,26.4,11,17.9,3824,1.46,hospital_store,Cantonment
+R50064,2026-09-08,193,6.6,3,17.6,3824,5.62,chain,Cantonment
+R50065,2026-09-08,135,41.2,7,7.9,1735,0.34,independent,Old Town
+R50066,2026-09-08,44,10.6,11,13.4,3910,3.28,hospital_store,Old Town
+R50067,2026-09-08,37,35.3,6,1.0,3277,7.84,hospital_store,Cantonment
+R50068,2026-09-09,125,19.4,8,13.1,2661,1.56,hospital_store,Old Town
+R50069,2026-09-09,164,43.1,5,10.1,2904,0.77,hospital_store,New Town
+R50070,2026-09-09,126,26.7,6,15.5,1680,3.83,chain,New Town
+R50071,2026-09-09,73,6.0,3,23.1,1769,7.36,chain,New Town
+R50072,2026-09-09,94,11.0,4,9.1,3131,7.33,chain,Old Town
+R50073,2026-09-09,58,15.7,11,6.6,2917,8.68,hospital_store,Old Town
+R50074,2026-09-09,196,5.5,1,22.6,4224,2.65,hospital_store,Cantonment
+R50075,2026-09-10,160,40.4,8,9.8,3928,0.38,hospital_store,New Town
+R50076,2026-09-10,184,14.1,6,5.4,1491,9.03,independent,Cantonment
+R50077,2026-09-10,107,24.9,0,14.1,3003,2.22,independent,Cantonment
+R50078,2026-09-10,142,41.7,5,23.0,2619,3.66,independent,Cantonment
+R50079,2026-09-10,141,39.6,0,18.3,2712,0.54,hospital_store,Old Town
+R50080,2026-09-10,2,36.9,10,10.4,2024,7.89,independent,Cantonment
+R50081,2026-09-10,89,25.6,1,5.9,3708,1.8,chain,Old Town
+R50082,2026-09-10,26,35.6,7,19.1,3237,4.33,hospital_store,Cantonment
+R50083,2026-09-10,161,42.2,3,24.3,4175,8.37,hospital_store,Cantonment
+R50084,2026-09-10,132,40.5,12,8.1,3237,3.78,independent,Old Town
+R50085,2026-09-11,165,25.9,10,11.4,2210,7.64,independent,Old Town
+R50086,2026-09-11,93,39.1,4,1.3,1573,9.28,independent,Cantonment
+R50087,2026-09-11,157,42.1,12,21.4,3476,9.28,chain,New Town
+R50088,2026-09-11,79,20.0,2,2.6,2794,7.73,independent,New Town
+R50089,2026-09-12,99,8.4,8,5.9,2310,6.88,independent,Old Town
+R50090,2026-09-12,158,21.7,7,2.3,1687,5.59,hospital_store,New Town
+R50091,2026-09-12,127,39.7,0,6.8,2168,9.13,hospital_store,New Town
+R50092,2026-09-12,76,29.5,10,6.8,1809,6.5,hospital_store,Cantonment
+R50093,2026-09-12,127,18.5,12,8.4,3139,8.49,independent,New Town
+R50094,2026-09-12,143,5.6,7,17.6,3908,6.59,independent,New Town
+R50095,2026-09-12,160,33.8,1,20.6,1875,6.41,chain,Old Town
+R50096,2026-09-12,78,34.6,7,0.5,4238,3.74,chain,Cantonment
+R50097,2026-09-12,26,39.8,5,18.6,1952,8.32,chain,New Town
+R50098,2026-09-12,119,19.1,6,15.5,1606,6.51,chain,Cantonment
+R50099,2026-09-12,103,42.5,5,3.3,1553,9.95,hospital_store,Cantonment
+R50100,2026-09-12,197,33.6,3,12.1,3397,6.75,chain,Cantonment
+R50101,2026-09-12,191,10.1,12,0.7,2506,4.83,hospital_store,New Town
+R50102,2026-09-13,26,12.4,3,5.6,2153,1.21,chain,Cantonment
+R50103,2026-09-13,191,23.7,4,14.6,3306,2.94,independent,New Town
+R50104,2026-09-13,125,13.3,8,20.6,2592,3.5,independent,Old Town
+R50105,2026-09-13,184,37.3,1,20.4,2378,9.18,independent,New Town
+R50106,2026-09-13,18,43.5,1,6.5,3623,4.91,chain,Old Town
+R50107,2026-09-13,191,40.2,12,8.7,1606,5.44,hospital_store,New Town
+R50108,2026-09-13,65,41.3,5,18.1,3529,1.67,independent,Cantonment
+R50109,2026-09-13,90,22.1,10,13.7,3855,6.94,independent,Old Town
+R50110,2026-09-13,156,34.4,4,23.8,1858,9.41,independent,New Town
+R50111,2026-09-14,20,16.3,6,23.5,2640,2.21,independent,Old Town
+R50112,2026-09-14,108,18.7,12,12.0,2768,8.28,chain,New Town
+R50113,2026-09-14,137,10.2,7,19.7,4025,7.7,independent,Old Town
+R50114,2026-09-14,162,32.8,0,7.6,3772,3.42,hospital_store,Old Town
+R50115,2026-09-14,67,32.9,3,3.3,1610,1.49,chain,Cantonment
+R50116,2026-09-14,72,16.6,9,11.0,2984,7.56,chain,New Town
+R50117,2026-09-15,84,39.9,1,14.3,2917,1.94,hospital_store,Old Town
+R50118,2026-09-15,147,6.5,8,0.2,2378,2.74,hospital_store,Old Town
+R50119,2026-09-15,22,40.0,3,11.6,2618,8.89,independent,New Town
+R50120,2026-09-15,56,44.2,3,7.5,2086,3.52,independent,Cantonment
+R50121,2026-09-15,58,23.5,4,7.9,2780,2.9,hospital_store,Old Town
+R50122,2026-09-15,6,39.4,8,18.5,2298,4.33,independent,New Town
+R50123,2026-09-15,175,12.9,12,7.7,1496,9.65,chain,Old Town
+R50124,2026-09-15,104,33.9,1,8.6,2317,5.5,chain,New Town
+R50125,2026-09-15,173,7.5,11,3.9,2008,4.32,hospital_store,Old Town
+R50126,2026-09-15,73,29.4,9,20.4,2837,5.73,independent,Old Town
+R50127,2026-09-15,170,23.8,8,19.6,3700,0.88,independent,New Town
+R50128,2026-09-16,144,17.4,8,6.1,1937,8.52,independent,Cantonment
+R50129,2026-09-16,68,9.6,8,5.0,3948,5.16,hospital_store,New Town
+R50130,2026-09-16,74,31.0,8,13.3,3627,9.07,independent,Old Town
+R50131,2026-09-16,80,42.7,4,9.5,2149,5.12,hospital_store,Cantonment
+R50132,2026-09-16,175,29.4,4,11.2,2992,0.74,chain,Old Town
+R50133,2026-09-16,124,6.9,12,18.6,4160,7.88,independent,Old Town
+R50134,2026-09-16,28,17.1,1,3.5,2858,3.83,chain,New Town
+R50135,2026-09-16,161,11.2,1,15.4,2020,2.69,chain,Old Town
+R50136,2026-09-16,62,38.0,7,7.6,1601,7.4,hospital_store,Cantonment
+R50137,2026-09-17,114,15.7,3,5.0,1573,0.84,chain,New Town
+R50138,2026-09-17,163,28.5,6,9.5,3251,5.51,independent,New Town
+R50139,2026-09-17,72,16.9,0,2.9,4137,6.9,hospital_store,New Town
+R50140,2026-09-18,87,23.3,6,9.3,4211,7.39,hospital_store,Cantonment
+R50141,2026-09-18,174,22.4,6,5.8,1696,9.39,independent,Cantonment
+R50142,2026-09-18,18,42.6,1,13.7,3399,0.59,hospital_store,Cantonment
+R50143,2026-09-18,97,40.4,8,6.5,3560,4.91,independent,New Town
+R50144,2026-09-18,51,7.6,5,19.3,3961,9.85,hospital_store,Old Town
+R50145,2026-09-18,99,30.2,9,12.9,2408,1.51,hospital_store,Old Town
+R50146,2026-09-18,4,5.5,10,2.6,3599,3.2,independent,New Town
+R50147,2026-09-19,147,30.4,11,12.6,2883,5.48,independent,Cantonment
+R50148,2026-09-19,110,44.5,0,3.4,2094,4.65,hospital_store,New Town
+R50149,2026-09-19,186,18.9,8,18.2,2647,7.7,hospital_store,Cantonment
+R50150,2026-09-19,133,8.4,6,9.7,3069,4.85,chain,Old Town
+R50151,2026-09-19,149,23.6,10,4.3,1992,2.81,hospital_store,New Town
+R50152,2026-09-19,22,23.9,2,17.9,2861,1.88,hospital_store,Old Town
+R50153,2026-09-20,139,15.8,7,15.7,3184,3.21,chain,New Town
+R50154,2026-09-20,120,18.9,9,12.3,4277,6.34,independent,Old Town
+R50155,2026-09-20,129,33.9,2,0.5,2351,5.74,independent,New Town
+R50156,2026-09-20,38,29.8,2,11.7,4286,9.99,independent,Cantonment
+R50157,2026-09-20,33,8.8,1,4.2,3150,1.28,hospital_store,Old Town
+R50158,2026-09-20,152,37.6,2,3.5,2395,4.05,independent,Old Town
+R50159,2026-09-20,81,6.8,1,19.4,3058,2.61,hospital_store,Old Town
+R50160,2026-09-20,41,5.2,4,2.2,2089,8.22,hospital_store,Old Town
+R50161,2026-09-20,102,7.9,11,11.1,3597,7.97,hospital_store,New Town
+R50162,2026-09-21,49,7.7,6,23.6,3941,8.66,independent,Old Town
+R50163,2026-09-21,50,18.6,11,0.6,1691,3.41,hospital_store,New Town
+R50164,2026-09-21,25,24.8,9,13.7,2704,4.41,independent,Cantonment
+R50165,2026-09-21,188,21.8,1,19.4,1799,1.49,chain,Old Town
+R50166,2026-09-21,176,19.4,1,13.6,1494,0.76,hospital_store,New Town
+R50167,2026-09-21,74,9.6,6,6.5,3106,1.2,hospital_store,Old Town
+R50168,2026-09-21,175,7.2,7,5.5,3278,3.36,independent,Old Town
+R50169,2026-09-21,28,41.5,1,19.4,1569,9.89,chain,Old Town
+R50170,2026-09-22,94,41.8,8,7.8,3010,2.49,independent,New Town
+R50171,2026-09-22,158,23.8,10,5.0,3823,7.46,chain,New Town
+R50172,2026-09-22,100,41.9,11,8.7,2724,8.13,independent,Old Town
+R50173,2026-09-22,95,30.5,5,19.8,2611,3.76,independent,Old Town
+R50174,2026-09-22,174,33.4,0,10.5,2121,9.43,independent,New Town
+R50175,2026-09-22,178,13.1,11,19.1,2668,5.85,chain,Cantonment
+R50176,2026-09-22,165,40.6,8,12.4,2698,0.41,hospital_store,Cantonment
+R50177,2026-09-22,59,25.4,11,21.2,2202,4.6,hospital_store,Cantonment
+R50178,2026-09-22,26,7.2,9,20.9,2647,9.61,independent,Old Town
+R50179,2026-09-22,188,37.4,1,9.6,3212,3.28,independent,Old Town
+R50180,2026-09-23,154,39.4,8,4.2,3827,1.79,independent,Old Town
+R50181,2026-09-23,183,11.0,0,14.6,1630,2.21,independent,Old Town
+R50182,2026-09-23,187,5.7,6,15.1,2180,6.07,chain,Old Town
+R50183,2026-09-23,180,44.8,3,14.0,3475,9.09,independent,Old Town
+R50184,2026-09-23,69,8.0,6,2.9,3651,3.88,chain,Old Town
+R50185,2026-09-23,112,33.9,9,13.8,3605,1.76,independent,Old Town
+R50186,2026-09-23,143,29.6,11,17.2,3741,3.63,hospital_store,Old Town
+R50187,2026-09-23,156,30.9,3,22.1,2386,4.3,independent,Cantonment
+R50188,2026-09-24,26,25.9,10,12.9,2482,1.83,hospital_store,New Town
+R50189,2026-09-24,11,37.4,11,20.1,2125,9.49,independent,New Town
+R50190,2026-09-24,52,20.2,6,8.9,3306,6.96,hospital_store,Old Town
+R50191,2026-09-24,193,16.3,0,10.0,2037,8.56,independent,Cantonment
+R50192,2026-09-24,135,15.9,8,0.9,3122,2.17,chain,Old Town
+R50193,2026-09-24,194,27.2,7,23.0,1599,8.38,hospital_store,New Town
+R50194,2026-09-24,184,44.8,8,17.1,2430,9.02,independent,Old Town
+R50195,2026-09-24,163,42.5,10,2.0,1782,1.36,hospital_store,New Town
+R50196,2026-09-24,105,10.1,12,15.7,1655,5.1,independent,Cantonment
+R50197,2026-09-24,144,14.8,1,17.8,3663,0.32,hospital_store,Cantonment
+R50198,2026-09-25,14,34.4,3,11.2,4031,3.63,chain,Old Town
+R50199,2026-09-25,187,6.6,12,19.1,1807,5.71,independent,Cantonment
+R50200,2026-09-25,146,20.9,3,16.2,4066,1.52,independent,New Town
+R50201,2026-09-25,86,21.1,4,24.5,1778,3.56,hospital_store,New Town
+R50202,2026-09-25,133,35.0,3,7.7,1604,5.12,hospital_store,Old Town
+R50203,2026-09-25,146,8.8,8,5.1,2893,0.52,independent,Cantonment
+R50204,2026-09-25,21,12.7,8,17.7,3309,5.55,independent,Cantonment
+R50205,2026-09-25,87,41.0,5,13.5,2656,3.07,hospital_store,Cantonment
+R50206,2026-09-25,51,11.0,12,8.5,2051,3.41,independent,New Town
+R50207,2026-09-25,131,44.1,9,18.2,1743,0.22,chain,Cantonment
+R50208,2026-09-26,195,9.3,7,24.2,2364,8.96,independent,Old Town
+R50209,2026-09-26,122,5.5,3,24.7,1968,6.22,chain,Cantonment
+R50210,2026-09-26,121,13.4,11,20.4,2184,5.7,independent,New Town
+R50211,2026-09-26,194,39.2,3,14.1,2629,9.36,hospital_store,Old Town
+R50212,2026-09-26,16,10.7,5,18.2,3616,4.15,hospital_store,New Town
+R50213,2026-09-26,33,36.1,5,20.4,4166,9.01,independent,Old Town
+R50214,2026-09-26,153,26.0,6,10.2,3202,3.46,independent,Cantonment
+R50215,2026-09-26,124,10.5,11,19.7,1555,2.36,hospital_store,Cantonment
+R50216,2026-09-26,16,40.2,3,1.7,2921,6.92,hospital_store,Old Town
+R50217,2026-09-26,154,31.3,6,4.6,1615,1.57,independent,New Town
+R50218,2026-09-27,27,44.9,7,13.5,2850,2.37,independent,Old Town
+R50219,2026-09-27,114,25.8,11,7.0,2035,6.55,independent,New Town
+R50220,2026-09-27,78,18.4,8,5.4,1619,6.16,hospital_store,Old Town
+R50221,2026-09-27,52,31.9,9,21.3,1594,9.6,hospital_store,Cantonment
+R50222,2026-09-27,198,14.2,8,8.6,3529,2.85,independent,New Town
+R50223,2026-09-27,62,16.9,9,20.3,3444,6.47,hospital_store,Old Town
+R50224,2026-09-27,101,10.9,1,2.8,3506,3.19,hospital_store,New Town
+R50225,2026-09-27,143,27.1,6,19.8,3581,5.44,independent,New Town
+R50226,2026-09-28,1,42.6,4,7.7,4164,5.45,hospital_store,New Town
+R50227,2026-09-28,12,38.3,1,12.0,2284,6.79,independent,Old Town
+R50228,2026-09-28,130,39.9,1,5.7,3631,9.37,independent,New Town
+R50229,2026-09-28,111,30.7,10,17.1,2722,5.12,hospital_store,New Town
+R50230,2026-09-28,100,28.9,8,5.3,3534,7.97,independent,Cantonment
+R50231,2026-09-28,118,25.9,10,10.1,2351,6.31,hospital_store,Old Town
+R50232,2026-09-28,116,24.1,7,13.8,3119,4.89,hospital_store,New Town
+R50233,2026-09-28,75,37.0,4,15.9,2072,1.77,independent,New Town
+R50234,2026-09-28,101,38.2,8,7.0,3211,4.69,hospital_store,Old Town
+R50235,2026-09-28,23,35.0,4,24.2,4118,1.67,chain,Cantonment
+R50236,2026-09-29,122,13.6,10,20.3,3752,3.34,hospital_store,Cantonment
+R50237,2026-09-29,182,33.1,11,6.3,3539,8.85,independent,Cantonment
+R50238,2026-09-29,195,8.7,5,18.1,4110,4.73,independent,New Town
+R50239,2026-09-29,144,44.8,1,12.1,1501,8.74,hospital_store,Cantonment
+R50240,2026-09-29,137,35.3,10,19.4,3732,2.65,independent,Old Town
+R50241,2026-09-29,129,44.9,7,14.8,3002,7.08,hospital_store,Old Town
+R50242,2026-09-29,109,29.4,3,20.0,3506,6.11,chain,Old Town
+R50243,2026-09-30,87,27.9,4,22.0,3728,7.92,independent,Old Town
+R50244,2026-09-30,101,23.8,2,15.2,4269,6.17,hospital_store,Old Town
+R50245,2026-09-30,168,31.4,10,21.3,1600,2.75,hospital_store,New Town
+R50246,2026-09-30,1,10.8,10,8.8,2858,4.65,hospital_store,Cantonment
+R50247,2026-09-30,163,22.6,2,23.9,1641,6.38,hospital_store,Old Town
+R50248,2026-09-30,66,22.7,2,6.0,3171,6.42,chain,Old Town
+R50249,2026-09-30,88,25.5,7,10.0,3249,5.5,independent,New Town
+R50250,2026-09-30,126,34.0,1,21.0,4260,1.95,independent,New Town
