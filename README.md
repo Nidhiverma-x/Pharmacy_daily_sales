@@ -32,7 +32,7 @@ This is a regression problem. We measure our model using MAE (Mean Absolute Erro
 ## Project Structure
 
 ```
-data/raw/          raw CSVs tracked by DVC
+data/raw/          raw CSVs (train & later tracked by DVC)
 src/pharmacy_sales/ all Python modules
 app/main.py        FastAPI service
 tests/             pytest tests
@@ -77,9 +77,9 @@ pytest tests/
 
 | File | Rows | Description |
 |---|---|---|
-| data/train.csv | ~1000 | Jan–Jun 2026, training data (messy) |
-| data/later.csv | 300 | Jul–Aug 2026, used for drift monitoring |
-| data/holdout_features.csv | 250 | Sep 2026, final blind prediction set |
+| data/raw/train.csv | 1,048 | Jan–Jun 2026, training data (messy, DVC tracked) |
+| data/raw/later.csv | 300 | Jul–Aug 2026, used for drift monitoring (DVC tracked) |
+| data/raw/holdout_features.csv | 250 | Sep 2026, final blind prediction set |
 
 ---
 

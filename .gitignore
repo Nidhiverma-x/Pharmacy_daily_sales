@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# MLflow (handbook section 8: commit mlflow.db, ignore artifact folders)
+mlruns/
+mlartifacts/
+
+# DVC local cache
+.dvc/tmp/
+.dvc/cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
